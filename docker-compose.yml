@@ -1,0 +1,12 @@
+services:
+  web:
+    build: .
+    container_name: chat-app
+    ports:
+      - "5000:5000"
+    volumes:
+      - chat-data:/app/data
+    restart: always
+
+volumes:
+  chat-data:
